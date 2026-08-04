@@ -98,7 +98,7 @@ function ContactUs() {
                                 </p>
 
                                 <p className="mt-1 text-lg leading-relaxed">
-                                    123 Pixel Avenue
+                                    Universitas Multimedia Nusantara
                                     <br />
                                     Tangerang, Banten
                                     <br />

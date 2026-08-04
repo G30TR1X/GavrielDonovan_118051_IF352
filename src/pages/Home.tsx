@@ -13,7 +13,6 @@ function Home() {
 
                 <div className="relative mx-auto grid min-h-[70vh] max-w-7xl items-center gap-12 px-6 py-12 lg:min-h-[85vh] lg:grid-cols-[1fr_460px]">
 
-                    {/* Hero Content */}
                     <div className="order-2 lg:order-1">
 
                         <span className="rounded-full border border-primary/30 bg-primary/10 px-4 py-2 text-xs uppercase tracking-[0.3em] text-primary">
@@ -57,7 +56,6 @@ function Home() {
 
                     </div>
 
-                    {/* Studio Map */}
                     <div className="order-1 lg:order-2">
 
                         <div className="rounded-3xl border border-primary/20 bg-surface p-5 shadow-[0_0_60px_rgba(46,125,50,0.15)]">
@@ -100,7 +98,6 @@ function Home() {
 
             </section>
 
-            {/* Studio Stats */}
             <section className="mx-auto max-w-7xl px-6">
 
                 <div className="grid gap-6 rounded-3xl border border-border bg-surface p-10 md:grid-cols-4">
@@ -126,7 +123,6 @@ function Home() {
 
             </section>
 
-            {/* About */}
             <section className="mx-auto max-w-7xl px-6 py-24">
 
                 <div className="grid gap-16 lg:grid-cols-2">
@@ -165,7 +161,6 @@ function Home() {
 
             </section>
 
-            {/* Featured Games */}
             <section className="mx-auto max-w-7xl px-6 pb-24">
 
                 <div className="rounded-3xl border border-border bg-surface p-10">

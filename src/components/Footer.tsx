@@ -69,7 +69,7 @@ function Footer() {
                         </p>
 
                         <p>
-                            📍 Yogyakarta, Indonesia
+                            📍 UMN, Tangerang, Banten, Indonesia
                         </p>
 
                     </div>
