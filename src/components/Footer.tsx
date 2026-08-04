@@ -61,11 +61,11 @@ function Footer() {
                     <div className="space-y-3 text-text-muted">
 
                         <p>
-                            📧 hello@normalgames.com
+                            📧 gavriel10donovan@gmail.com
                         </p>
 
                         <p>
-                            📞 +62 812 3456 7890
+                            📞 +62 815 5675 2086
                         </p>
 
                         <p>

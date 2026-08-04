@@ -78,7 +78,7 @@ function ContactUs() {
                                 </p>
 
                                 <p className="mt-1 text-lg">
-                                    hello@normalgames.com
+                                    gavriel10donovan@gmail.com
                                 </p>
                             </div>
 
@@ -88,7 +88,7 @@ function ContactUs() {
                                 </p>
 
                                 <p className="mt-1 text-lg">
-                                    +62 812 3456 7890
+                                    +62 815 5675 2086
                                 </p>
                             </div>
 
