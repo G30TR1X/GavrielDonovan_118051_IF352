@@ -4,7 +4,7 @@ function Navbar() {
     return (
         <header className="h-20 border-b">
             <nav className="mx-auto flex h-full max-w-7xl items-center justify-between px-6">
-                <h1 className="text-xl font-bold">
+                <h1 className="text-xl font-heading">
                     Company
                 </h1>
 
